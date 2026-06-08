@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MOZD070528MQRTNNA6
+MOZD070528MQRTNNA6
